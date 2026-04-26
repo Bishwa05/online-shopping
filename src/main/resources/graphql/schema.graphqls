@@ -1,0 +1,41 @@
+type Product {
+    id: ID!
+    name: String!
+    description: String!
+    price: Float!
+    stock: Int!
+}
+
+type CartItem {
+    product: Product!
+    quantity: Int!
+}
+
+type OrderItem {
+    productId: ID!
+    productName: String!
+    quantity: Int!
+    unitPrice: Float!
+}
+
+type Order {
+    id: ID!
+    username: String!
+    items: [OrderItem!]!
+    totalAmount: Float!
+    createdAt: String!
+}
+
+type Query {
+    products: [Product!]!
+    product(id: ID!): Product
+    myCart: [CartItem!]!
+    myOrders: [Order!]!
+}
+
+type Mutation {
+    addToCart(productId: ID!, quantity: Int!): [CartItem!]!
+    removeFromCart(productId: ID!): [CartItem!]!
+    placeOrder: Order!
+    createProduct(name: String!, description: String!, price: Float!, stock: Int!): Product!
+}

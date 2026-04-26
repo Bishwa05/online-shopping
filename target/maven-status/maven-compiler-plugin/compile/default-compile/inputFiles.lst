@@ -1,0 +1,14 @@
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/OnlineShoppingApplication.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/config/SecurityConfig.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/controller/CartRestController.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/controller/ProductRestController.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/controller/ShoppingGraphqlController.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/dto/AddToCartRequest.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/dto/ProductRequest.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/model/CartItem.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/model/Order.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/model/OrderItem.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/model/Product.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/service/CartService.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/service/OrderService.java
+/Users/bishwa/Documents/code/online-shopping/src/main/java/com/example/onlineshopping/service/ProductService.java
